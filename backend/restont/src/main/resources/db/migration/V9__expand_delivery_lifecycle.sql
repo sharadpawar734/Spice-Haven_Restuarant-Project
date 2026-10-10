@@ -1,0 +1,6 @@
+ALTER TABLE delivery_assignment
+    MODIFY COLUMN status VARCHAR(40) NOT NULL DEFAULT 'ASSIGNED',
+    ADD COLUMN arrived_at DATETIME(6) NULL,
+    ADD COLUMN failed_at DATETIME(6) NULL,
+    ADD COLUMN cancelled_at DATETIME(6) NULL,
+    ADD COLUMN failure_reason VARCHAR(500) NULL;

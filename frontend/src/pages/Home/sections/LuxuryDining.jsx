@@ -1,0 +1,1 @@
+export default function LuxuryDining(){return <section className="luxury-section"><div className="luxury-overlay"><div className="home-container"><div className="eyebrow">The Spice Haven experience</div><h2>Luxury Dining, Warmly Served</h2><p>From intimate dinners to celebrations, every detail is shaped to make your time with us memorable.</p></div></div></section>}

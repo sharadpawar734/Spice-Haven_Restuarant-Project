@@ -1,0 +1,56 @@
+.google-delivery-map {
+  display: grid;
+  overflow: hidden;
+  border: 1px solid #e4dac8;
+  border-radius: 12px;
+  background: #f3f1ec;
+}
+
+.google-delivery-map-canvas,
+.google-delivery-map > iframe {
+  display: block;
+  width: 100%;
+  height: 320px;
+  border: 0;
+}
+
+.google-delivery-map-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  padding: 9px 13px;
+  background: #fffdf8;
+}
+
+.google-delivery-map-footer p {
+  margin: 0;
+  color: #59665a;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.google-delivery-map-footer a {
+  flex: 0 0 auto;
+  color: #315d3d;
+  font-size: 12px;
+  font-weight: 700;
+  text-underline-offset: 2px;
+}
+
+.google-delivery-map-empty {
+  display: grid;
+  min-height: 220px;
+  place-items: center;
+  padding: 20px;
+  color: #687266;
+  font-size: 13px;
+  text-align: center;
+}
+
+@media (max-width: 620px) {
+  .google-delivery-map-canvas,
+  .google-delivery-map > iframe { height: 260px; }
+  .google-delivery-map-footer { align-items: flex-start; flex-direction: column; }
+}

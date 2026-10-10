@@ -1,0 +1,2 @@
+import { Link } from 'react-router-dom';
+export default function ContactCTA(){return <section className="contact-cta"><div><div className="eyebrow">Visit us</div><h2>Ready for a memorable meal?</h2><p>Reserve your table or explore our menu.</p><div className="hero-actions"><Link to="/reservation" className="home-button alt">Book a Table</Link><Link to="/contact" className="home-button">Contact Us</Link></div></div></section>}

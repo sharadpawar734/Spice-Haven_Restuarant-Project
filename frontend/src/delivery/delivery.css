@@ -1,0 +1,57 @@
+.delivery-layout { min-height: 100vh; }
+.delivery-sidebar { width: 245px; flex: 0 0 245px; background: #f0e9dc; border-right: 1px solid #e4dac8; padding: 28px 18px; display: flex; flex-direction: column; justify-content: space-between; }
+.delivery-sidebar h1 { margin: 0; color: #183426; font: 700 22px Georgia,serif; }
+.delivery-sidebar > div:first-child > p { color: #817664; font-size: 12px; }
+.delivery-brand-row { display: flex; align-items: center; gap: 10px; }
+.delivery-brand-row p { margin: 5px 0 0; color: #817664; font-size: 12px; }
+.delivery-profile-image { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; background: #e4dac8; }
+.delivery-sidebar nav { display: grid; gap: 6px; margin-top: 30px; }
+.delivery-sidebar nav button,.delivery-sidebar-footer button { padding: 11px 12px; border: 0; border-radius: 8px; background: transparent; color: #435248; text-align: left; font: inherit; cursor: pointer; }
+.delivery-sidebar nav button.active,.delivery-sidebar nav button:hover { background: #f6ecd7; color: #183426; font-weight: 650; }
+.delivery-sidebar-footer { display: grid; gap: 8px; padding-top: 18px; border-top: 1px solid #e4dac8; color: #334238; font-size: 13px; }
+.delivery-sidebar-footer button { padding-left: 0; }
+.delivery-main { width: min(1200px,100%); margin: 0 auto; padding: 38px clamp(18px,4vw,52px); }
+.delivery-heading { display: flex; justify-content: space-between; align-items: center; gap: 18px; margin-bottom: 24px; }
+.delivery-heading p { margin: 0 0 5px; color: #9a6a1d; font-size: 10px; font-weight: 700; letter-spacing: .15em; }
+.delivery-heading h2 { margin: 0; color: #12251c; font: 700 30px Georgia,serif; }
+.delivery-availability { border: 1px solid #d8d0c2; border-radius: 999px; padding: 10px 14px; background: #fffdf8; color: #5e5140; font: inherit; cursor: pointer; }
+.delivery-availability.online { background: #e6f1e3; color: #2d6739; }
+.delivery-availability.offline { background: #f4e8e4; color: #873f34; }
+.delivery-stats { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 14px; }
+.delivery-stats article,.delivery-card,.delivery-profile { border: 1px solid #e4dac8; border-radius: 13px; background: #fffdf8; box-shadow: 0 8px 24px #12251c0b; }
+.delivery-stats article { display: grid; gap: 12px; padding: 20px; }
+.delivery-stats span { color: #756f66; font-size: 13px; }
+.delivery-stats strong { color: #183426; font: 700 27px Georgia,serif; }
+.delivery-notice { padding: 12px; border: 1px solid #d5e6d1; background: #edf6eb; color: #275832; border-radius: 8px; }
+.delivery-assignment-alert { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 16px; padding: 15px 18px; border: 1px solid #c7dfc2; border-radius: 11px; background: #edf6eb; color: #275832; }
+.delivery-assignment-alert div { display: grid; gap: 4px; }
+.delivery-assignment-alert span { font-size: 13px; }
+.delivery-assignment-alert button { min-height: 40px; padding: 8px 14px; border: 0; border-radius: 8px; background: #1c3e2b; color: white; font: inherit; font-weight: 650; cursor: pointer; }
+.delivery-list { display: grid; gap: 14px; }
+.delivery-empty { padding: 28px; text-align: center; color: #756f66; background: #fffdf8; border: 1px solid #e4dac8; border-radius: 12px; }
+.delivery-card { padding: 18px; }
+.delivery-card-top { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+.delivery-card-top small { color: #a07835; font-size: 10px; font-weight: 700; letter-spacing: .1em; }
+.delivery-card-top h3 { margin: 5px 0 10px; color: #183426; }
+.delivery-card-top > strong { padding: 6px 10px; border-radius: 20px; color: #365b3a; background: #eaf2e7; font-size: 11px; }
+.delivery-card p,.delivery-card li { color: #5d6259; font-size: 13px; line-height: 1.6; }
+.delivery-card ul { padding-left: 18px; }
+.delivery-status-flow { display: flex; flex-wrap: wrap; gap: 7px; margin: 12px 0; padding: 0; list-style: none; }
+.delivery-status-flow li { padding: 5px 8px; border: 1px solid #e6e2d8; border-radius: 20px; color: #73776f; font-size: 10px; }
+.delivery-status-flow li.complete { border-color: #d3e5d0; background: #edf6eb; color: #36633b; }
+.delivery-status-flow li.current { border-color: #315d3d; background: #315d3d; color: #fff; }
+.delivery-action-link { display: inline-block; margin: 4px 0 12px; color: #426844; font-weight: 650; font-size: 13px; }
+.delivery-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.delivery-actions button { min-height: 46px; padding: 10px 18px; border: 0; border-radius: 9px; background: #183426; color: white; font: inherit; font-weight: 650; cursor: pointer; }
+.delivery-actions button.secondary { background: #f3e6e0; color: #873f34; }
+.delivery-actions select { max-width: 290px; min-height: 42px; padding: 8px 10px; border: 1px solid #d8d0c2; border-radius: 8px; background: #fffdf8; font: inherit; font-size: 12px; }
+.delivery-failure-note { padding: 10px; border-radius: 8px; background: #f9ede8; color: #873f34 !important; }
+.delivery-actions button:disabled,.delivery-availability:disabled { opacity: .55; cursor: wait; }
+.courier-live-map { display: grid; gap: 6px; margin: 12px 0; color: #60705c; font-size: 11px; }
+.delivery-profile { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; padding: 22px; }
+.delivery-profile label { display: grid; gap: 7px; color: #425045; font-size: 13px; font-weight: 600; }
+.delivery-profile input { width: 100%; min-height: 42px; border: 1px solid #d8d0c2; border-radius: 7px; padding: 9px 11px; font: inherit; }
+.delivery-profile button { justify-self: start; }
+@media(max-width:850px) { .delivery-sidebar { width: 190px; flex-basis: 190px; } .delivery-stats { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width:640px) { .delivery-layout { display: block; } .delivery-sidebar { width: 100%; padding: 15px; border-right: 0; border-bottom: 1px solid #e4dac8; } .delivery-sidebar nav { display: flex; overflow-x: auto; margin-top: 12px; } .delivery-sidebar nav button { flex: 0 0 auto; white-space: nowrap; } .delivery-sidebar-footer { display: none; } .delivery-main { padding: 22px 14px; } .delivery-heading h2 { font-size: 24px; } .delivery-profile { grid-template-columns: 1fr; } .delivery-assignment-alert { align-items: stretch; flex-direction: column; } }
+@media(max-width:420px) { .delivery-stats { grid-template-columns: 1fr 1fr; gap: 8px; } .delivery-stats article { padding: 14px; } .delivery-stats strong { font-size: 22px; } .delivery-heading { align-items: flex-start; flex-direction: column; } }

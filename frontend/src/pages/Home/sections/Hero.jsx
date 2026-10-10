@@ -1,0 +1,2 @@
+import { Link } from 'react-router-dom';
+export default function Hero(){return <section className="home-hero"><div className="hero-copy"><div className="eyebrow">Welcome to The Spice Haven</div><h1>Authentic Flavours.<br/><span>Unforgettable Moments.</span></h1><p>A warm dining experience where authentic flavours, creative dishes and heartfelt hospitality come together.</p><div className="hero-actions"><Link to="/menu" className="home-button">Order Now</Link><Link to="/reservation" className="home-button alt">Book Table</Link></div></div></section>}
